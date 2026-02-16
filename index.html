@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div class="logo">
+            <h1>To Do List</h1>
+        </div>
+        
+        <form id="form">
+            <input type="text" placeholder="Masukkan kegiatan anda" id="inputan">
+            <select name="priority" id="priority">
+                <option value="" disabled selected hidden>
+                -- Pilih Priority --
+                </option>
+                <option data-priority="high" value="high">High</option>
+                <option data-priority="medium" value="medium">Medium</option>
+                <option data-priority="low" value="low">Low</option>
+            </select>
+            <button type="submit" id="tambah">Tambah</button>
+        </form>
+        <hr>
+        <div id="search">
+            <input type="text" placeholder="Cari kegiatan anda">
+            <button id="filter">
+                <img src="/gambar/bars-solid-full.svg" alt="">
+            </button>
+            <ul>
+                <li data-sortir="all">All</li>
+                <li data-sortir="high">High</li>
+                <li data-sortir="medium">Medium</li>
+                <li data-sortir="low">Low</li>
+            </ul>
+        </div>
+
+        <div id="containerAllTask">
+            <div id="containerUncompleted">
+                <div class="judul">
+                    <h3>Task Uncompleted</h3>
+                </div>
+                
+                <div id="uncompletedTask">
+                    <!-- <div class="kosong">
+                        <p>Tidak ada tugas</p>
+                    </div> -->
+                    <!-- <div class="card">
+                        <input type="checkbox">
+                        <p class="tugas">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Praesentium veniam quo laboriosam, illum sit consectetur, repellendus corrupti aliquam, qui aliquid nam officiis. Earum praesentium, sapiente fugiat excepturi ea tenetur repudiandae?</p>
+                        <p class="prio" data-priority="high">priority : Medium</p>
+                        <input type="text">
+                        <select name="priority" id="priority">
+                            <option value="" disabled selected hidden>
+                            Pilih Priority
+                            </option>
+                            <option data-priority="high" value="high">High</option>
+                            <option data-priority="medium" value="medium">Medium</option>
+                            <option data-priority="low" value="low">Low</option>
+                        </select>
+                        <button class="editBtn">Edit</button>
+                        <button class="deleteBtn">Delete</button>
+                    </div> -->
+                </div>
+            </div>
+            <div id="containerCompleted">
+                <div class="judul">
+                    <h3>Task Completed</h3>
+                </div>
+
+                <div id="completedTask">
+                    
+                </div>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
